@@ -69,6 +69,9 @@
     text-transform: uppercase; opacity: 0.78; transition: color 0.25s, opacity 0.25s;
   }
   nav .nav-links a:hover, nav .nav-links a:focus-visible { color: var(--warm); opacity: 1; }
+  /* the name stays on one line; the menu wraps neatly beside it */
+  nav .logo { white-space: nowrap; margin-right: 1rem; }
+  @media (max-width: 680px) { nav .nav-links { display: flex; flex-wrap: wrap; justify-content: flex-end; row-gap: 0.4rem; } nav .logo { font-size: 1.02rem; margin-right: 0.5rem; } nav .nav-links a { margin-left: 0.75rem; } }
   @media (max-width: 680px) {
     nav { padding: 0.85rem 1.25rem; }
     nav .nav-links a { margin-left: 1rem; font-size: 0.62rem; letter-spacing: 0.5px; }
